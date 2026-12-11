@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "contract_sum": 12400000.0,
+    "items": 19,
+    "start": "2026-10-12",
+    "finish": "2027-06-30",
+    "months": 9,
+    "peak_month": "2027-04",
+    "peak_value": 2505614.83,
+    "halfway_month": "2027-03",
+    "halfway_pct": 61.57,
+    "average_monthly": 1377777.78,
+    "total_net": 12400000.0
+  },
+  "retention": 0.05,
+  "months": [
+    {
+      "month": "2026-10",
+      "gross": 508511.4,
+      "cumulative_gross": 508511.4,
+      "cumulative_pct": 4.1,
+      "net": 483085.83,
+      "cumulative_net": 483085.83,
+      "retention_held": 25425.57
+    },
+    {
+      "month": "2026-11",
+      "gross": 955582.1,
+      "cumulative_gross": 1464093.5,
+      "cumulative_pct": 11.81,
+      "net": 907802.99,
+      "cumulative_net": 1390888.82,
+      "retention_held": 73204.68
+    },
+    {
+      "month": "2026-12",
+      "gross": 872526.82,
+      "cumulative_gross": 2336620.32,
+      "cumulative_pct": 18.84,
+      "net": 828900.48,
+      "cumulative_net": 2219789.3,
+      "retention_held": 116831.02
+    },
+    {
+      "month": "2027-01",
+      "gross": 1319523.87,
+      "cumulative_gross": 3656144.19,
+      "cumulative_pct": 29.49,
+      "net": 1253547.68,
+      "cumulative_net": 3473336.98,
+      "retention_held": 182807.21
+    },
+    {
+      "month": "2027-02",
+      "gross": 1774721.54,
+      "cumulative_gross": 5430865.73,
+      "cumulative_pct": 43.8,
+      "net": 1685985.46,
+      "cumulative_net": 5159322.44,
+      "retention_held": 271543.29
+    },
+    {
+      "month": "2027-03",
+      "gross": 2203599.59,
+      "cumulative_gross": 7634465.32,
+      "cumulative_pct": 61.57,
+      "net": 2093419.61,
+      "cumulative_net": 7252742.05,
+      "retention_held": 381723.27
+    },
+    {
+      "month": "2027-04",
+      "gross": 2505614.83,
+      "cumulative_gross": 10140080.15,
+      "cumulative_pct": 81.77,
+      "net": 2380334.09,
+      "cumulative_net": 9633076.14,
+      "retention_held": 507004.01
+    },
+    {
+      "month": "2027-05",
+      "gross": 1639810.26,
+      "cumulative_gross": 11779890.41,
+      "cumulative_pct": 95.0,
+      "net": 1557819.75,
+      "cumulative_net": 11190895.89,
+      "retention_held": 588994.52
+    },
+    {
+      "month": "2027-06",
+      "gross": 620109.59,
+      "cumulative_gross": 12400000.0,
+      "cumulative_pct": 100.0,
+      "net": 1209104.11,
+      "cumulative_net": 12400000.0,
+      "retention_held": 0.0
+    }
+  ]
+}
