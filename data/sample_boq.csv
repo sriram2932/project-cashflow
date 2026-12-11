@@ -1,0 +1,20 @@
+id,description,trade,amount,start,finish,shape
+BQ-01,Preliminaries,Preliminaries,570000.00,2026-10-12,2027-06-30,linear
+BQ-02,"Bored piling, 200 piles",Substructure,930000.00,2026-10-12,2026-11-20,s-curve
+BQ-03,Pile caps and ground beams,Substructure,740000.00,2026-11-09,2026-12-18,s-curve
+BQ-04,Ground floor slab,Substructure,410000.00,2026-12-07,2027-01-15,s-curve
+BQ-05,"RC frame, columns and beams",Structure,1650000.00,2026-12-21,2027-03-26,s-curve
+BQ-06,"Floor slabs, first to third floor",Structure,1020000.00,2027-01-04,2027-03-26,s-curve
+BQ-07,Roof structure and covering,Structure,560000.00,2027-03-15,2027-04-23,s-curve
+BQ-08,Brickwork and blockwork,Architectural,690000.00,2027-01-25,2027-04-16,s-curve
+BQ-09,Plastering and screed,Architectural,540000.00,2027-02-22,2027-05-14,s-curve
+BQ-10,Waterproofing to roofs and wet areas,Architectural,210000.00,2027-04-05,2027-05-07,bell
+BQ-11,Tiling to floors and walls,Finishes,480000.00,2027-03-22,2027-05-28,s-curve
+BQ-12,"Painting, internal and external",Finishes,390000.00,2027-04-19,2027-06-11,s-curve
+BQ-13,Joinery and doors,Finishes,670000.00,2027-03-29,2027-06-04,s-curve
+BQ-14,Sanitary ware and plumbing,MEP,730000.00,2027-02-15,2027-05-21,s-curve
+BQ-15,Electrical installation,MEP,730000.00,2027-02-08,2027-06-04,s-curve
+BQ-16,Air conditioning,MEP,520000.00,2027-03-08,2027-05-28,bell
+BQ-17,"Lifts, 2 units",MEP,790000.00,2026-12-14,2027-06-11,front
+BQ-18,External works and drainage,External,460000.00,2027-05-03,2027-06-25,s-curve
+BQ-19,Landscaping,External,310000.00,2027-05-24,2027-06-30,back
